@@ -1,0 +1,9 @@
+{
+  "name": "Racing Bastide Féminin",
+  "short_name": "Racing Féminin",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#092f57",
+  "description": "Résultats et fiches des équipes du Racing Bastide Féminin"
+}

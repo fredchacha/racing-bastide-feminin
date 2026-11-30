@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#092f57">
+<link rel="manifest" href="manifest.json">
+<title>Racing Bastide Féminin</title>
+<style>
+:root{--navy:#073763;--red:#b52235;--bg:#f4f6f9;--ink:#17212b;--muted:#667383}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:linear-gradient(135deg,#062b50,#0a4c80);color:#fff;padding:24px 18px 22px}
+header .eyebrow{font-size:12px;letter-spacing:.13em;text-transform:uppercase;opacity:.8}
+h1{font-size:25px;line-height:1.15;margin:7px 0 6px}header p{margin:0;font-size:14px;opacity:.88}
+main{max-width:680px;margin:0 auto;padding:18px}
+.notice{background:#fff;border-left:4px solid var(--red);padding:13px 14px;border-radius:10px;font-size:13px;color:#4d5a67;margin-bottom:16px;box-shadow:0 2px 8px #13263a0a}
+.section-title{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);margin:18px 2px 10px}
+.team{background:#fff;border-radius:15px;padding:15px;margin-bottom:11px;box-shadow:0 3px 12px #112c4510;display:flex;align-items:center;gap:12px}
+.crest{width:44px;height:44px;border-radius:50%;background:#f8e9ec;color:var(--red);display:grid;place-items:center;font-size:19px;font-weight:900;border:2px solid #eed2d7;flex-shrink:0}
+.team-info{flex:1;min-width:0}.team-name{font-weight:800;color:var(--navy);font-size:16px;line-height:1.25}.team-sub{font-size:12px;color:var(--muted);margin-top:4px}
+a.open{display:inline-block;margin-top:10px;background:var(--navy);color:#fff;text-decoration:none;padding:9px 13px;border-radius:9px;font-size:13px;font-weight:700}
+.arrow{color:var(--navy);font-size:24px;padding:0 4px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:12px 0 28px}
+</style>
+</head>
+<body>
+<header>
+ <div class="eyebrow">Club • Football féminin</div>
+ <h1>Racing Bastide<br>Féminin</h1>
+ <p>Les équipes du club • Saison 2026–2027</p>
+</header>
+<main>
+ <div class="notice"><strong>Prototype v1</strong><br>Cette première version rassemble les quatre équipes et ouvre leurs fiches officielles FFF. La récupération automatique des scores et classements sera ajoutée après validation de l'accès aux données.</div>
+ <div class="section-title">Les équipes</div>
+ <section id="teams">
+  <article class="team">
+   <div class="crest">RB</div><div class="team-info"><div class="team-name">Senior F</div><div class="team-sub">Équipe senior féminine</div><a class="open" href="https://epreuves.fff.fr/competition/club/565263-racing-bastide-feminin/equipe/2026_205209_SEF_5/equipe" target="_blank" rel="noopener">Voir la fiche FFF</a></div><div class="arrow">›</div>
+  </article>
+  <article class="team">
+   <div class="crest">RB</div><div class="team-info"><div class="team-name">U18 F – U17 F – U16 F</div><div class="team-sub">Équipe jeunes</div><a class="open" href="https://epreuves.fff.fr/competition/club/565263-racing-bastide-feminin/equipe/2026_205209_U18F_1/equipe" target="_blank" rel="noopener">Voir la fiche FFF</a></div><div class="arrow">›</div>
+  </article>
+  <article class="team">
+   <div class="crest">RB</div><div class="team-info"><div class="team-name">U18 F – U17 F – U16 F 21</div><div class="team-sub">Équipe jeunes 21</div><a class="open" href="https://epreuves.fff.fr/competition/club/565263-racing-bastide-feminin/equipe/2026_205209_U18F_3/equipe" target="_blank" rel="noopener">Voir la fiche FFF</a></div><div class="arrow">›</div>
+  </article>
+  <article class="team">
+   <div class="crest">RB</div><div class="team-info"><div class="team-name">U15 F – U14 F</div><div class="team-sub">Équipe jeunes</div><a class="open" href="https://epreuves.fff.fr/competition/club/565263-racing-bastide-feminin/equipe/2026_205209_U15F_2/equipe" target="_blank" rel="noopener">Voir la fiche FFF</a></div><div class="arrow">›</div>
+  </article>
+ </section>
+ <div class="section-title">À venir</div>
+ <div class="notice">Prochaine étape : afficher ici les derniers scores, les matchs à venir et les classements directement dans l'application.</div>
+ <footer>Données de compétition : FFF • Prototype non officiel du club</footer>
+</main>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+}
+</script>
+</body>
+</html>
